@@ -1,4 +1,4 @@
-1.[Home](https://github.com/kororaproject/website/wiki)
+[Home](https://github.com/kororaproject/website/wiki)
 + [Development Notes](https://github.com/kororaproject/website/wiki/Development-Notes)
 + [Getting Korora](https://github.com/kororaproject/website/wiki/Getting-Korora)
     + [Which Desktop for Your Korora](https://github.com/kororaproject/website/wiki/Which-Desktop-for-Your-Korora)
