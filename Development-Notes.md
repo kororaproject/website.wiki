@@ -13,3 +13,6 @@ If this is done it may be better to move this wiki to that repo.
 First is a totally new document (albeit with formatting that is not supported on the site) - https://github.com/kororaproject/website/wiki/Working-With-Archives  
 Second is an existing document that has been edited - https://github.com/kororaproject/website/wiki/Which-Desktop-for-Your-Korora  
 An alternative to syncing back to the website would be to use the wiki and change the link on the website. This change would require the approval of the core team.
+### Known Incompatibilites
+The Korora website accepts HTML in documentation but it is ignored on Github.  
+The Korora site doesn't handle tables which work on Github
